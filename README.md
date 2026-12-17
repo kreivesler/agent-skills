@@ -8,7 +8,7 @@
 
 Monolithic `AGENTS.md` files mix universal engineering standards with project-specific secrets, brand copy, and domain rules. This repository separates **reusable workflows** into standalone `SKILL.md` skills (Markdown with YAML frontmatter) so any compatible AI agent or project can:
 
-- **Reuse rules by reference** via symlinks without copying or maintaining duplicate files across repositories.
+- **Reuse rules by reference (single source of truth):** Link via symlinks without copying or maintaining duplicate files; updating `agent-skills` (`git pull`) updates every linked project at once.
 - **Keep context lean** through progressive disclosure (only skill names and descriptions load upfront; full instructions load on demand).
 - **Opt in selectively** per repository by linking only the needed skills, while keeping brand identity, architecture maps, and `.env` credentials strictly inside each project.
 
@@ -24,7 +24,7 @@ Monolithic `AGENTS.md` files mix universal engineering standards with project-sp
 | `clean-code-engineering` | Clean Code, modularization and reuse via `cp`, anti-drift, and production safety |
 | `data-security-and-privacy` | Error sanitization with `ERROR_CODES.md`, hardcoded-secret/`.env` checks, and zero real PII in UI or mocks |
 | `git-github-workflow` | Dedicated branches, atomic commits without agent co-author, secret hygiene, and multi-platform GitHub Actions releases |
-| `readme-and-changelog` | Scannable `README.md` structure and Keep a Changelog `CHANGELOG.md` standards |
+| `readme-and-changelog` | Scannable `README.md` structure, Keep a Changelog `CHANGELOG.md`, and `SUMMARY.md` directory maps |
 | `snapcraft-classic-packaging` | `confinement: classic` snaps, `stage-packages`, `patchelf` isolation, linter checks, and store approval |
 
 ### Frontend, UI & SEO
