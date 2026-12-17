@@ -2,8 +2,8 @@
 
 ## Mandatory Execution Rules
 
-1. **Read the discipline skill first:** Before taking any action, you MUST read and follow the `agent-execution-discipline` skill.
-2. **Use the available skills:** Always check and follow the applicable skill(s) below before planning, writing code, drafting copy, or running commands.
+1. **Read the discipline skill first:** Before taking any action, if `agent-execution-discipline` is not already loaded in full in your current context, you MUST read its `SKILL.md` first and follow it strictly.
+2. **Read and use applicable skills:** Whenever an applicable skill below is not loaded in full in your current context (including after context compaction), you MUST read its `SKILL.md` before planning, writing code, drafting copy, or running commands.
 3. **Do not add unrequested content:** Never add extra content, sections, files, dependencies, or features that were not explicitly requested by the user without asking for authorization first.
 
 ## Skills Catalog (When to Use Each Skill)
