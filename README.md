@@ -21,7 +21,8 @@ Monolithic `AGENTS.md` files mix universal engineering standards with project-sp
 | Skill | Focus |
 | :--- | :--- |
 | `agent-execution-discipline` | Approval-first execution, alignment in the user's language before changes, zero unrequested search, and strict directory boundaries |
-| `clean-code-engineering` | Clean Code, modularization and reuse via `cp`, anti-drift, error sanitization, and production safety |
+| `clean-code-engineering` | Clean Code, modularization and reuse via `cp`, anti-drift, and production safety |
+| `data-security-and-privacy` | Error sanitization with `ERROR_CODES.md`, hardcoded-secret/`.env` checks, and zero real PII in UI or mocks |
 | `git-github-workflow` | Dedicated branches, atomic commits without agent co-author, secret hygiene, and multi-platform GitHub Actions releases |
 | `readme-and-changelog` | Scannable `README.md` structure and Keep a Changelog `CHANGELOG.md` standards |
 | `snapcraft-classic-packaging` | `confinement: classic` snaps, `stage-packages`, `patchelf` isolation, linter checks, and store approval |
@@ -55,4 +56,4 @@ git clone https://github.com/kreivesler/agent-skills.git
 
 2. Point your AI agent's global skills directory (or a workspace skills folder) via a symbolic link to your cloned `agent-skills` directory, for example `~/.agent/config/skills/` or `.agent/skills/`, linking either the whole folder or only the skills you need.
 
-3. Keep project-specific data (organization details, repository layout, error codes, and `.env` credentials) exclusively in each project's own `AGENTS.md` and `.env`.
+3. Copy the starter [AGENTS.md](./AGENTS.md) to your project root and keep project-specific data (organization details, repository layout, error codes, and `.env` credentials) exclusively in each project's own `AGENTS.md` and `.env`.
