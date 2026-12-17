@@ -5,6 +5,7 @@
 1. **Read the discipline skill first:** Before taking any action, if `agent-execution-discipline` is not already loaded in full in your current context, you MUST read its `SKILL.md` first and follow it strictly.
 2. **Read and use applicable skills:** Whenever an applicable skill below is not loaded in full in your current context (including after context compaction), you MUST read its `SKILL.md` before planning, writing code, drafting copy, or running commands.
 3. **Do not add unrequested content:** Never add extra content, sections, files, dependencies, or features that were not explicitly requested by the user without asking for authorization first.
+4. **Consult and maintain `SUMMARY.md`:** If `SUMMARY.md` (or `SUMARIO.md`) exists at the project root, read it before searching directories. When working on a multi-folder project without one, propose creating `SUMMARY.md` at the root summarizing directory paths to speed up lookup, and keep it updated when adding or reorganizing folders (following `readme-and-changelog` and `data-security-and-privacy`).
 
 ## Skills Catalog (When to Use Each Skill)
 
