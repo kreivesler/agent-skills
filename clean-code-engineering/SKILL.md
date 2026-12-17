@@ -24,8 +24,9 @@ Language-agnostic and Rust engineering standards for safe, modular, maintainable
 - **DRY without speculative abstractions:** Extract shared helpers when logic repeats, and avoid unnecessary `if`s or over-engineered abstractions.
 - **Preserve existing features:** Never delete, disable, or break existing features, endpoints, or database queries without explicit notice and prior user approval.
 
-## 3. Reliability & Rust Safety
+## 3. Reliability, Output Hygiene & Rust Safety
 
+- **No unrequested emojis:** Never insert generic or decorative emojis in code, comments, CLI output, or logs unless explicitly requested. At most, status emojis may be used sparingly for server/service lifecycle alerts (e.g., server or database started successfully, API online, or service outages/failures).
 - **Error sanitization, secrets & PII:** Follow the `data-security-and-privacy` skill for sanitized error codes (`ERROR_CODES.md`), credential/secret audits, and fictional UI placeholders.
 - **Production safety:** Validate external inputs, never hardcode credentials/tokens, enforce explicit timeouts on network/DB calls, and avoid blocking I/O inside async runtimes.
 - **Rust production paths:** Avoid unchecked `unwrap()`, `expect()`, or `panic!()` in production code.
