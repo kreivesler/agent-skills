@@ -34,3 +34,9 @@ Standards for preventing sensitive data leaks across error handling, codebases, 
   - Phone: `9999-9999` (or `+1 555-0100`)
   - Address: `123 Example Street`
   - Password: masked input or clearly fictional placeholder only (never a real password).
+
+## 4. Input Validation, Auth Anti-Enumeration & Build Hardening
+
+- **Strict schema validation (Frontend & Backend):** Always validate all inputs and forms on both client and server sides using typed schema libraries (e.g., `zod` in JS/TS, `catfive` in Rust); never rely on client-side validation alone.
+- **Zero account enumeration in Auth:** On login, registration, or password-reset forms, **never** reveal whether an email, username, or password exists in the database. Always return uniform generic messages (e.g., `"Invalid credentials"` on login; `"If the account exists, instructions were sent"` on reset) and never expose keys or internal details.
+- **Build obfuscation & anti-reverse-engineering hardening:** In production/release builds, strip debug symbols (`strip`), disable public frontend source maps, apply client-side minification/obfuscation where supported, and avoid bundling unused internal API schemas or routes.

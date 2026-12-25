@@ -21,11 +21,11 @@ Language-agnostic and Rust engineering standards for safe, modular, maintainable
 - **Thin consumers & entry points:** Keep consuming files (`main.rs`, `mod.rs`, route handlers, pages, controllers) as thin orchestrators that import, wire, and delegate—never pile helper functions or heavy logic directly into the consumer file.
 - **Split early (no God Files):** When adding a new feature, service, or group of helpers, create a dedicated submodule/file and import it cleanly instead of appending everything onto an existing file. Expose a minimal public surface at the module boundary.
 - **Small functions:** Keep functions single-purpose with shallow nesting (cyclomatic complexity `<= 10`).
-- **Reuse and modularize via `cp` (never rewrite from scratch):**
-  - When creating a module/endpoint that mirrors an existing one, copy (`cp`) the existing file and adapt its exports, types, and handlers cleanly instead of rewriting from scratch.
-  - When modularizing monolithic code, copy (`cp`) the source file into the new module/files, trim what does not belong, and adjust exports/imports cleanly to avoid rewrites and regressions.
+- **Reuse and modularize via `cp` / copy-paste to save tokens (never rewrite from scratch):**
+  - When creating or fixing code, propose safe modularization first rather than rewriting working logic.
+  - Copy (`cp`) or copy-paste existing working files/blocks and adapt only what is needed (exports, types, handlers) to save tokens and prevent regressions.
 - **DRY without speculative abstractions:** Extract shared helpers when logic repeats, and avoid unnecessary `if`s or over-engineered abstractions.
-- **Preserve existing features:** Never delete, disable, or break existing features, endpoints, or database queries without explicit notice and prior user approval.
+- **Preserve existing features & unrelated code:** Never delete, disable, or accidentally drop code, logic, features, endpoints, or database queries that are outside the fix scope without explicit notice and prior user approval.
 
 ## 3. Reliability, Output Hygiene & Rust Safety
 
