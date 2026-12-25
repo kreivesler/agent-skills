@@ -33,4 +33,6 @@ Language-agnostic and Rust engineering standards for safe, modular, maintainable
 - **Error sanitization, secrets & PII:** Follow the `security` skill for sanitized error codes (`ERROR_CODES.md`), credential/secret audits, and fictional UI placeholders.
 - **Production safety:** Validate external inputs, enforce explicit timeouts on network/DB calls, and avoid blocking I/O inside async runtimes.
 - **Rust production paths:** Avoid unchecked `unwrap()`, `expect()`, or `panic!()` in production code.
-- **Host safety:** Avoid triggering redundant parallel builds or test runs (`cargo check`, `cargo build`, etc.) when another build is already active.
+- **Hardware-aware CLI limits:** Before running heavy builds, test suites, or CPU/RAM/disk-intensive tasks, check available host capacity (CPU cores, free RAM, disk space) and cap CLI concurrency (e.g., `-j <n>`, `--jobs`, worker/thread limits) to preserve performance and prevent freezes or OOM.
+- **No concurrent heavy tasks:** Avoid triggering redundant parallel builds or test runs (`cargo check`, `cargo build`, etc.) when another heavy process is already active.
+- **Advise the user:** When a task pressures available hardware resources (e.g., heavy linkers, large containers, or local models), warn the user and recommend the best option (lowering parallelism, running in stages, or offloading to CI).

@@ -43,7 +43,8 @@ Monolithic `AGENTS.md` files mix universal engineering standards with project-sp
 | `email` | Pain-driven B2B outreach, multi-page official-site verification, plain-text copy, and `.env` SMTP sending |
 | `messaging` | Natural 1:1 DMs (LinkedIn/WhatsApp), 1st-person tone, browser protocol, and objection patterns |
 | `linkedin` | Organic LinkedIn post structure, algorithm hygiene, and minimalist visual design |
-| `media` | Clean deliverable filenames and stripping AI/tool traces from EXIF/XMP/PDF/MP4 metadata |
+| `media` | Clean deliverable filenames, Fibonacci color/layout harmony, and stripping AI/tool traces from EXIF/XMP/PDF/MP4 metadata |
+| `legal` | Dense, hierarchical, loophole-free legal documents (contracts, terms, policies) under applicable law |
 
 ---
 

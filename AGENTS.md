@@ -22,7 +22,8 @@
 - `email`: Researching B2B leads, multi-page site verification, drafting cold emails, or sending via `.env` SMTP.
 - `messaging`: Drafting or reviewing 1:1 DMs (LinkedIn/WhatsApp) or operating WhatsApp Web.
 - `linkedin`: Writing LinkedIn posts or designing minimalist LinkedIn visuals.
-- `media`: Naming deliverable media/documents and stripping AI/tool metadata.
+- `media`: Naming deliverable media/documents, Fibonacci color/layout rules, and stripping AI/tool metadata.
+- `legal`: Drafting dense, loophole-free legal documents (contracts, terms, policies, notices) under applicable law.
 
 ## Project-Specific Context
 
