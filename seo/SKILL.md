@@ -43,3 +43,10 @@ Framework-agnostic standards for search engine visibility, AI discovery (`llms.t
 
 - **Private / sensitive routes** (login, registration, dashboards, admin panels, internal user/client routes) must include `<meta name="robots" content="noindex, nofollow">` and must **never** be listed in `robots.txt`, `sitemap.xml`, `llms.txt`, or JSON-LD.
 - **Public routes:** Include all indexable public pages in `sitemap.xml` (served with `Content-Type: application/xml; charset=utf-8`), and reference the sitemap URL in `public/robots.txt`.
+
+## 6. Deep, Natural SEO Content (Site & Blog)
+
+- **Substantial depth (never generic, shallow, or summarized):** Site pages and blog articles must deliver concrete examples, real operational context, and practical depth rather than short, superficial overviews.
+- **Multiple sections covering multiple angles:** Structure content into several well-scoped `H2`/`H3` sections addressing distinct facets of the topic (problem, business/technical impact, solution workflow, practical use cases, and next steps) to capture broader organic search intent.
+- **Natural keyword distribution:** Weave primary keywords and semantic variations naturally across the title, introduction, headings, and body paragraphs without artificial keyword stuffing.
+- **Mandatory anti-AI pre-review:** Before delivering or publishing any site or blog copy, review the full text following the `writing` skill (zero em-dashes, no robotic AI clichés, no empty filler, and natural human cadence).
