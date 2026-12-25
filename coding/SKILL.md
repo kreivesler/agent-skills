@@ -17,7 +17,10 @@ Language-agnostic and Rust engineering standards for safe, modular, maintainable
 
 ## 2. Modularity, Reuse (`cp`) & Preservation
 
-- **Small, modular units:** Keep functions single-purpose with shallow nesting (cyclomatic complexity `<= 10`). Avoid monolithic single-file modules.
+- **Separation of Concerns (SoC) & Single Responsibility per file:** Never mix routing/entry points, business logic, data access, validation, and UI presentation in the same file. Each file/module must own a single, cohesive responsibility.
+- **Thin consumers & entry points:** Keep consuming files (`main.rs`, `mod.rs`, route handlers, pages, controllers) as thin orchestrators that import, wire, and delegate—never pile helper functions or heavy logic directly into the consumer file.
+- **Split early (no God Files):** When adding a new feature, service, or group of helpers, create a dedicated submodule/file and import it cleanly instead of appending everything onto an existing file. Expose a minimal public surface at the module boundary.
+- **Small functions:** Keep functions single-purpose with shallow nesting (cyclomatic complexity `<= 10`).
 - **Reuse and modularize via `cp` (never rewrite from scratch):**
   - When creating a module/endpoint that mirrors an existing one, copy (`cp`) the existing file and adapt its exports, types, and handlers cleanly instead of rewriting from scratch.
   - When modularizing monolithic code, copy (`cp`) the source file into the new module/files, trim what does not belong, and adjust exports/imports cleanly to avoid rewrites and regressions.
