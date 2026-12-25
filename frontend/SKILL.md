@@ -38,6 +38,7 @@ Framework-agnostic standards for clean utility interfaces, Tailwind CSS styling,
 ## 4. Copy & Localization Separation
 
 - **Separate UI text for translation (i18n-ready):** Keep user-facing strings decoupled from UI layout/components (in dedicated locale dictionaries, copy modules, or message maps) so the interface can be translated cleanly without hunting through markup.
+- **Prevent browser auto-translate interference:** When configuring app-level i18n, set `<html lang="...">` to match the active locale and include `<meta name="google" content="notranslate">` (and/or `translate="no"` on i18n-managed containers) so Chrome's automatic translator does not override translated copy or corrupt reactive DOM nodes.
 - **Copy style:** Follow the `writing` skill for all user-facing strings (no em-dashes, no internal tech jargon, no redundant copy).
 
 ## 5. Media Accessibility

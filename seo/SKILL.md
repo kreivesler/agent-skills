@@ -32,17 +32,20 @@ Framework-agnostic standards for search engine visibility, AI discovery (`llms.t
 
 ## 4. AI Discovery (`llms.txt`)
 
-- Maintain `public/llms.txt` in structured Markdown:
+- Maintain a **content-dense** `public/llms.txt` in structured Markdown with rich, thorough descriptions of the organization, services, products, differentiators, and a complete map of public routes (never a shallow stub):
   - `# Organization / Project Name`
-  - `> One-sentence summary`
+  - `> Clear summary`
   - Public contact and official profile links
-  - Categorized sections (`## Services`, `## Products`, `## Content / Docs`) with concise descriptions and public URLs only.
+  - Detailed categorized sections (`## Services`, `## Products`, `## Public Routes & Docs`) with public URLs only.
 - Serve `/llms.txt` explicitly with `Content-Type: text/plain; charset=utf-8`.
 
-## 5. Sensitive Routes (`noindex`) & `sitemap.xml`
+## 5. Sensitive Routes (`noindex`), Automatic `sitemap.xml` & Search Setup
 
 - **Private / sensitive routes** (login, registration, dashboards, admin panels, internal user/client routes) must include `<meta name="robots" content="noindex, nofollow">` and must **never** be listed in `robots.txt`, `sitemap.xml`, `llms.txt`, or JSON-LD.
-- **Public routes:** Include all indexable public pages in `sitemap.xml` (served with `Content-Type: application/xml; charset=utf-8`), and reference the sitemap URL in `public/robots.txt`.
+- **Automatic `sitemap.xml` for public routes:** Configure automatic `sitemap.xml` generation (synced with the route registry and/or dynamic content such as blog posts) whenever new public routes are added, served with `Content-Type: application/xml; charset=utf-8` and referenced in `public/robots.txt`.
+- **Guide user on Search Console, Bing & Cloudflare:** When preparing or launching a site, remind the user (if not already configured) to:
+  1. Verify the domain and submit `sitemap.xml` in **Google Search Console** and **Bing Webmaster Tools**.
+  2. Review **Cloudflare** settings (Full/Strict SSL, appropriate cache/bypass rules for `/sitemap.xml` and `/llms.txt`, and WAF/Bot settings configured so legitimate crawlers like Googlebot and Bingbot are not blocked).
 
 ## 6. Deep, Natural SEO Content (Site & Blog)
 
