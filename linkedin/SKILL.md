@@ -12,6 +12,7 @@ Editorial and visual standards for high-engagement organic LinkedIn posts.
 ## 1. Copy & Algorithm Rules
 
 - **Copy style:** Follow the `writing` skill (zero em-dashes, zero decorative emojis, concise and direct).
+- **Consistent professional tone (never mirror commenters/prospects):** Always maintain a clear, respectful, professional tone representing the company. Never mirror informal slang, abbreviations, or casual styles from comments or replies.
 - **Immediate 2-line hook:** Open directly with a concrete fact, operational risk, or measurable outcome before the "see more" fold. Never start with a generic institutional introduction.
 - **Short and breathable (2–6 lines):** Deliver **one central idea per post**. Avoid dense walls of text or bundling multiple topics or products into a single post.
 - **Audience pain focus:** Prioritize practical, real-world problems of the project's target audience (operational efficiency, risk reduction, time/cost savings, or measurable gains), backed by tangible examples.
