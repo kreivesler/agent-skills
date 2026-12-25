@@ -31,13 +31,20 @@ Standards for clean file naming, Fibonacci color harmony, and metadata sanitizat
   - **Accent / focal (~10–14%):** Reserved strictly for key metrics, highlights, or primary CTAs.
 - **Harmonic hue progression (`137.5°` golden angle):** When building a new palette from scratch for media assets, derive hue or tonal steps using Fibonacci intervals or the golden angle (`137.5°`) to achieve natural visual balance and clear contrast.
 
-## 4. Typography Scale, Contrast & Safe Margins
+## 4. Fibonacci Visual Composition & Layout
+
+- **Phi Grid (`38.2% / 23.6% / 38.2%`):** Place primary focal elements (subject, product UI, key metric, or headline) along golden-ratio intersections rather than dead center.
+- **Golden Spiral flow:** Guide the viewer's eye naturally by anchoring the focal hook in the dense curve of the spiral and leaving the outer area clean.
+- **Negative-space ratio (`~61.8%` open / `~38.2%` content):** Keep most of the canvas breathable so graphics scan cleanly in feeds and thumbnails.
+- **Fibonacci spacing rhythm (`8, 13, 21, 34, 55, 89` px):** Use Fibonacci numbers for padding, gaps, margins, and corner radii to maintain consistent visual proportion.
+
+## 5. Typography Scale, Contrast & Safe Margins
 
 - **Proportional type scale:** Use a clear ratio between headings and body text (e.g., `1.5x`–`1.618x`) to keep visual hierarchy scannable.
 - **Safe margins:** Keep generous padding around edges so text and key elements are never clipped in thumbnails, social previews, or mobile crops.
 - **WCAG contrast:** Maintain readable contrast (`>= 4.5:1` for normal text and `>= 3:1` for large headings), especially over dark backgrounds, gradients, or photos.
 
-## 5. Formats, Optimization & Visual QA
+## 6. Formats, Optimization & Visual QA
 
 - **Web & Open Graph images:** Export as `WebP` (or lightweight `PNG`) in standard ratios (`1200x630` for OG or `16:9`), compressed without losing sharpness.
 - **Videos:** Export `MP4` (`H.264` + `AAC`) with `faststart` enabled for fast web playback.
