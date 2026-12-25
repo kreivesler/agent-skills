@@ -1,5 +1,5 @@
 ---
-name: web-seo-and-indexing
+name: seo
 description: >-
   Use this skill when adding or auditing web page SEO, Google Search snippet
   character limits, SSR metadata, Open Graph, JSON-LD structured data,

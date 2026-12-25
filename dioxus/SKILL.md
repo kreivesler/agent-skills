@@ -1,5 +1,5 @@
 ---
-name: dioxus-app-patterns
+name: dioxus
 description: >-
   Use this skill when building, configuring, or debugging Dioxus 0.7 Desktop,
   Web, or Fullstack applications (Dioxus.toml icons, OnceLock DB pools,
@@ -48,4 +48,4 @@ icon = [
 
 ## 4. Dioxus 0.7 API Reference
 
-Dioxus 0.7 removed legacy APIs (`cx`, `Scope`, `use_state`). For up-to-date RSX, components, `use_signal`, `use_memo`, `use_context`, `use_resource`, `Routable`, `#[post]`/`#[get]`, and hydration (`use_server_future`), see [dioxus_07_api.md](./references/dioxus_07_api.md).
+Dioxus 0.7 removed legacy APIs (`cx`, `Scope`, `use_state`). For up-to-date RSX, components, `use_signal`, `use_memo`, `use_context`, `use_resource`, `Routable`, `#[post]`/`#[get]`, and hydration (`use_server_future`), see [api.md](./references/api.md).

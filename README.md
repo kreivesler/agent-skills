@@ -1,48 +1,49 @@
 # Agent Skills
 
-> Modular, project-agnostic AI agent skills decoupled by use case, covering software engineering, UI/SEO, documentation, CI/CD, packaging, and B2B workflows.
+> Modular, project-agnostic AI agent skills decoupled by use case, covering software engineering, writing, UI/SEO, documentation, CI/CD, packaging, and B2B workflows.
 
 ---
 
 ## Why Decouple Rules into Skills?
 
-Monolithic `AGENTS.md` files mix universal engineering standards with project-specific secrets, brand copy, and domain rules. This repository separates **reusable workflows** into standalone `SKILL.md` skills (Markdown with YAML frontmatter) so any compatible AI agent or project can:
+Monolithic `AGENTS.md` files mix universal engineering standards with project-specific secrets, brand copy, and domain rules. This repository separates **reusable workflows** into focused single-purpose `SKILL.md` skills (Markdown with YAML frontmatter) so any compatible AI agent or project can:
 
 - **Reuse rules by reference (single source of truth):** Link via symlinks without copying or maintaining duplicate files; updating `agent-skills` (`git pull`) updates every linked project at once.
-- **Keep context lean** through progressive disclosure (only skill names and descriptions load upfront; full instructions load on demand).
-- **Opt in selectively** per repository by linking only the needed skills, while keeping brand identity, architecture maps, and `.env` credentials strictly inside each project.
+- **Keep context lean:** Load only skill names and descriptions upfront, and read full instructions only for the exact skill needed (cutting token usage).
+- **Opt in selectively:** Link only the skills each repository needs, while keeping brand identity, architecture maps, and `.env` credentials strictly inside each project.
 
 ---
 
 ## Skill Catalog
 
-### Engineering, Git & Delivery
+### Engineering, Security & Delivery
 
 | Skill | Focus |
 | :--- | :--- |
-| `agent-execution-discipline` | Approval-first execution, alignment in the user's language before changes, zero unrequested search, and strict directory boundaries |
-| `clean-code-engineering` | Clean Code, modularization and reuse via `cp`, anti-drift, and production safety |
-| `data-security-and-privacy` | Error sanitization with `ERROR_CODES.md`, hardcoded-secret/`.env` checks, and zero real PII in UI or mocks |
-| `git-github-workflow` | Dedicated branches, atomic commits without agent co-author, secret hygiene, and multi-platform GitHub Actions releases |
-| `readme-and-changelog` | Scannable `README.md` structure, Keep a Changelog `CHANGELOG.md`, and `SUMMARY.md` directory maps |
-| `snapcraft-classic-packaging` | `confinement: classic` snaps, `stage-packages`, `patchelf` isolation, linter checks, and store approval |
+| `discipline` | Approval-first execution, alignment in the user's language before changes, zero unrequested search/content, and directory boundaries |
+| `coding` | Clean Code, modularization and reuse via `cp`, anti-drift, and production safety |
+| `security` | Error sanitization (`ERROR_CODES.md`), never reading `.env`, hardcoded-secret checks, and zero real PII in UI or mocks |
+| `git` | Dedicated branches, atomic commits without agent co-author, secret hygiene, and multi-platform GitHub Actions releases |
+| `docs` | Scannable `README.md` structure, Keep a Changelog `CHANGELOG.md`, and `SUMMARY.md` directory maps |
+| `snapcraft` | `confinement: classic` snaps, `stage-packages`, `patchelf` isolation, linter checks, and store approval |
 
-### Frontend, UI & SEO
+### Writing, Frontend & SEO
 
 | Skill | Focus |
 | :--- | :--- |
-| `clean-ui-copy-design` | Minimalist UI hierarchy, Iconify CSS icons, i18n text separation, and media accessibility |
-| `web-seo-and-indexing` | Google SERP character limits, SSR metadata, Open Graph, JSON-LD, `llms.txt`, `noindex`, and `sitemap.xml` |
-| `dioxus-app-patterns` | Dioxus 0.7 APIs, `Dioxus.toml` icons, `OnceLock` DB pools, Tailwind via `dx`, and `#[server]` boundaries |
+| `writing` | Human-style copywriting, zero em-dashes, zero tech jargon for non-devs, and no defensive self-explanations |
+| `frontend` | Minimalist UI hierarchy, Iconify CSS icons, i18n text separation, and media accessibility |
+| `seo` | Google SERP character limits, SSR metadata, Open Graph, JSON-LD, `llms.txt`, `noindex`, and `sitemap.xml` |
+| `dioxus` | Dioxus 0.7 APIs, `Dioxus.toml` icons, `OnceLock` DB pools, Tailwind via `dx`, and `#[server]` boundaries |
 
 ### Outreach, Content & Media
 
 | Skill | Focus |
 | :--- | :--- |
-| `b2b-email-prospecting` | Pain-driven B2B outreach, multi-page official-site verification, plain-text copy, and `.env` SMTP sending |
-| `direct-sales-messaging` | Natural 1:1 DMs (LinkedIn/WhatsApp), human-led tone, browser protocol, and objection patterns |
-| `linkedin-content-design` | Organic LinkedIn copy structure and minimalist visual design guidelines |
-| `media-metadata-hygiene` | Clean deliverable filenames and stripping AI/tool traces from EXIF/XMP/PDF/MP4 metadata |
+| `email` | Pain-driven B2B outreach, multi-page official-site verification, plain-text copy, and `.env` SMTP sending |
+| `messaging` | Natural 1:1 DMs (LinkedIn/WhatsApp), 1st-person tone, browser protocol, and objection patterns |
+| `linkedin` | Organic LinkedIn post structure, algorithm hygiene, and minimalist visual design |
+| `media` | Clean deliverable filenames and stripping AI/tool traces from EXIF/XMP/PDF/MP4 metadata |
 
 ---
 

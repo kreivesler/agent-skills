@@ -1,9 +1,9 @@
 ---
-name: agent-execution-discipline
+name: discipline
 description: >-
   Use this skill to enforce strict approval-first agent behavior: wait for
-  complete user requirements and explicit authorization before editing,
-  committing, exploring unrequested paths, or leaving the current directory.
+  complete requirements and explicit authorization before editing, committing,
+  adding unrequested content, or leaving the current directory.
 ---
 
 # Agent Execution Discipline
@@ -19,7 +19,7 @@ Behavioral guardrails ensuring the agent never acts impulsively or outside the u
 
 - **Consult with a descriptive example first:** Never decide how a project, structure, code layout, or text should proceed on your own. Always present a clear proposal with a descriptive example **in the user's language** for user audit and approval before executing.
 
-## 3. Zero Fabrication & Scope Boundaries
+## 3. Scope Boundaries & Zero Fabrication
 
 - **Do not add unrequested content:** Never insert extra content, sections, files, dependencies, or features that were not explicitly requested by the user without asking for authorization first.
 - **Do not invent or search unrequested paths:** Never fabricate information, file contents, or paths, and never go searching for files or directories that were not requested by the user.

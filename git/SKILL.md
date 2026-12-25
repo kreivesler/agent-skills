@@ -1,5 +1,5 @@
 ---
-name: git-github-workflow
+name: git
 description: >-
   Use this skill when creating branches, staging and committing changes,
   auditing repositories for sensitive files, or configuring GitHub Actions
@@ -18,9 +18,9 @@ Standards for clean branching, atomic commits, secret hygiene, and multi-platfor
 
 ## 2. Secret & Environment Hygiene
 
-- **Never commit secrets or local environments:** Never add `.env`, `.env.*`, `venv/`, `.venv/`, `node_modules/`, private keys, API tokens, or sensitive user data to Git—especially in public repositories.
+- Follow the `security` skill for `.env`, `venv/`, and credential protection.
 - **Pre-commit check:** Inspect `.gitignore`, `git status`, and `git diff --staged` before every commit to confirm no credentials, local paths, or temporary artifacts are staged.
 
 ## 3. GitHub Actions CI / Release Workflows
 
-For multi-platform Rust/Dioxus release workflow patterns (tag triggers, OS matrix, `rust-cache`, `dioxus-cli`, and secret-backed release publishing), see [github_actions_release.md](./references/github_actions_release.md).
+For multi-platform Rust/Dioxus release workflow patterns (tag triggers, OS matrix, `rust-cache`, `dioxus-cli`, and secret-backed release publishing), see [actions.md](./references/actions.md).

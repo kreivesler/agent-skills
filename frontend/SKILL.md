@@ -1,14 +1,14 @@
 ---
-name: clean-ui-copy-design
+name: frontend
 description: >-
-  Use this skill when designing or reviewing UI layouts, user-facing copy,
-  icons, media accessibility, or i18n-ready text separation across any web or
-  desktop frontend.
+  Use this skill when designing or reviewing UI layouts, Iconify CSS icons,
+  media accessibility, or i18n-ready text separation across any web or desktop
+  frontend.
 ---
 
-# Clean UI, Copy & Visual Design
+# Frontend UI, Icons & Accessibility
 
-Framework-agnostic standards for minimalist interfaces, consistent Iconify icons, accessible media, and translation-ready copy.
+Framework-agnostic standards for minimalist interfaces, consistent Iconify icons, accessible media, and translation-ready UI structure.
 
 ## 1. Visual Hierarchy & Layout
 
@@ -17,12 +17,10 @@ Framework-agnostic standards for minimalist interfaces, consistent Iconify icons
 - **Clear hero CTAs:** Keep hero actions focused (one solid primary CTA + one bordered secondary CTA) paired with a single short supporting line.
 - **Icons via Iconify CSS:** Never use generic/decorative emojis or ad-hoc inline SVGs. Use **Iconify CSS classes** (e.g., `heroicons--*`, `lucide--*`, `devicon-plain--*` from `iconify.css`) styled with `currentColor` and size utility classes.
 
-## 2. Copy & Localization Discipline
+## 2. Copy & Localization Separation
 
 - **Separate UI text for translation (i18n-ready):** Keep user-facing strings decoupled from UI layout/components (in dedicated locale dictionaries, copy modules, or message maps) so the interface can be translated cleanly without hunting through markup.
-- **Zero em-dashes or en-dashes:** Never use em-dashes (`—`) or en-dashes (`–`) in user-facing copy; use commas, periods, or colons instead.
-- **Zero internal tech jargon:** Do not expose internal frameworks, libraries, languages, or implementation details to end users (unless the page is explicitly for a developer tool).
-- **Zero redundant or self-explanatory copy:** Keep labels, status indicators, and descriptions concise and purposeful—remove filler text and obvious explanations.
+- **Copy style:** Follow the `writing` skill for all user-facing strings (no em-dashes, no internal tech jargon, no redundant copy).
 
 ## 3. Media Accessibility
 

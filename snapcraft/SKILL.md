@@ -1,5 +1,5 @@
 ---
-name: snapcraft-classic-packaging
+name: snapcraft
 description: >-
   Use this skill when packaging, building, or debugging Snapcraft snaps with
   confinement: classic (stage-packages, patchelf RPATH/interpreter isolation,
