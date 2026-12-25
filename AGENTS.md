@@ -11,6 +11,11 @@
 
 - `discipline`: Mandatory before any action. Approval-first execution, alignment in the user's language before changes, zero unrequested content or path searches, and strict directory boundaries.
 - `coding`: Writing, refactoring, modularizing (`cp` and adjust exports), or reviewing code.
+- `testing`: Writing, running, or reviewing unit, integration, and E2E tests with real assertions and fictional fixtures.
+- `debugging`: Reproducing failures, inspecting root cause from real logs/state, and verifying fixes.
+- `database`: Designing schemas, safe migrations, parameterized queries, triggers, and modern/post-quantum data encryption.
+- `api`: Designing or reviewing REST/RPC contracts, status codes, pagination, rate limiting, and error payloads.
+- `deploy`: Writing multi-stage Dockerfiles, non-root containers, runtime secrets, healthchecks, and rollback plans.
 - `security`: Error sanitization (`ERROR_CODES.md`), never reading `.env` files, secret audits, and fictional UI/mock placeholders (`John Doe`).
 - `git`: Creating branches, atomic commits (no agent co-author), checking `.gitignore`, or configuring GitHub Actions releases.
 - `docs`: Creating or updating `README.md`, `CHANGELOG.md`, and `SUMMARY.md`.

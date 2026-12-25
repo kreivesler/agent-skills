@@ -22,6 +22,11 @@ Monolithic `AGENTS.md` files mix universal engineering standards with project-sp
 | :--- | :--- |
 | `discipline` | Approval-first execution, alignment in the user's language before changes, zero unrequested search/content, and directory boundaries |
 | `coding` | Clean Code, modularization and reuse via `cp`, anti-drift, and production safety |
+| `testing` | Unit/integration/E2E coverage, security-path tests, fictional fixtures, and honest reporting |
+| `debugging` | Reproduction-first root-cause investigation and verified minimal fixes |
+| `database` | Parameterized queries, safe migrations, disciplined triggers, and post-quantum (PQC) data encryption |
+| `api` | Consistent HTTP/RPC contracts, pagination, idempotency, timeouts, and rate limiting |
+| `deploy` | Multi-stage containers, non-root execution, runtime secrets, healthchecks, and rollbacks |
 | `security` | Error sanitization (`ERROR_CODES.md`), never reading `.env`, hardcoded-secret checks, and zero real PII in UI or mocks |
 | `git` | Dedicated branches, atomic commits without agent co-author, secret hygiene, and multi-platform GitHub Actions releases |
 | `docs` | Scannable `README.md` structure, Keep a Changelog `CHANGELOG.md`, and `SUMMARY.md` directory maps |
